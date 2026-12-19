@@ -25,6 +25,7 @@ st.set_page_config(
     layout="wide",
 )
 
+st.write(st.get_option("theme.backgroundColor"), st.get_option("server.enableStaticServing"))
 
 def logo_data_uri():
   if not os.path.exists("logo.png"):
